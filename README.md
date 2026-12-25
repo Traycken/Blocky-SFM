@@ -34,4 +34,4 @@ or
 
 ## 📄 License
 
-This project is open-source.
+This project is open-source, under the [MIT License](LICENSE).
